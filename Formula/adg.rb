@@ -3,8 +3,8 @@ require "language/node"
 class Adg < Formula
   desc "Agent Directory Group toolkit for plugins and skills"
   homepage "https://github.com/RbBtSn0w/adg"
-  url "https://registry.npmjs.org/@rbbtsn0w/adg/-/adg-1.0.5.tgz"
-  sha256 "4d5d55da527ce4cb7c053e46ce67a474bdecfba7ccee3724a6df1620d5152b5b"
+  url "https://registry.npmjs.org/@rbbtsn0w/adg/-/adg-1.1.0.tgz"
+  sha256 "7f6283162d12a49d7d5050872fdd686a608db36f00abbdb618483dabcfa439f0"
   license "MIT"
 
   depends_on "node"
