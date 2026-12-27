@@ -3,16 +3,16 @@ class GhAddressCr < Formula
 
   desc "Deterministic PR review-resolution control plane runtime"
   homepage "https://github.com/RbBtSn0w/gh-address-cr"
-  url "https://files.pythonhosted.org/packages/87/4d/d26989e2ab3d5bc20909de8129db1df9de9f2b26a6aa3535093c23b80193/gh_address_cr-3.25.0.tar.gz"
-  sha256 "eb5ed859b198836fc6084497e6021adbc48a6a5e911bc51ceb76551bc1d53fc0"
+  url "https://files.pythonhosted.org/packages/04/4c/c1168eb40a922de2bed46608bae3cce7070e6d97ff9ee6a65ef67e3b5ad1/gh_address_cr-3.26.0.tar.gz"
+  sha256 "02e6aff919807ba5a8a10878351605c62cff1bdd3e342fc41b16b1db526a8352"
   license "MIT"
 
   bottle do
-    root_url "https://github.com/RbBtSn0w/gh-address-cr/releases/download/v3.25.0"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:   "a84dafdd27ed6727517f03f572abdb9d38175be9af546f85ad9542ab25445444"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia: "bb308ca4b6306337d8d2c4157539bb717ad569bea177cd0f439367867fffa6bf"
-    sha256 cellar: :any_skip_relocation, tahoe:         "324a8a5d47d276b23ad3925a1f216eebbe7c4ae09b0672a16b3bdea04e49322b"
-    sha256 cellar: :any_skip_relocation, sequoia:       "ea56379e8719d28527b533cb1366dcfe088591d6a636410599addb4985af6e68"
+    root_url "https://github.com/RbBtSn0w/gh-address-cr/releases/download/v3.26.0"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:   "e4beaad49d20e10be5c9fd413bd046377f3776377ad7d9a9f9ae2804d41ede93"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia: "be0e8594a53c16f96bc56eac32bdc483dc52443e392dfdd3c89b80f1c0054222"
+    sha256 cellar: :any_skip_relocation, tahoe:         "e53279255e975324d4aaf7e5f3b84dba530c7a28c5d09272b218a2f247714610"
+    sha256 cellar: :any_skip_relocation, sequoia:       "e5132ca6c9e32cff58fdefae7bc27302ff77b85e1e0131efe673ff2723ded5c1"
   end
 
   depends_on "python@3.14"
